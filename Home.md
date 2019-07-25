@@ -63,7 +63,14 @@ http://**[ENGINEERING-DASHBOARD-URL-TO-CHANGE]**/engineering/index.html#AED **[P
 See a example below
 ![Configuration in CAST Management Studio](https://github.com/CAST-Extend/com.castsoftware.uc.NewViolationsReport/raw/master/CMS-URLConfiguration.jpg)
 
+
 3. Before generating a second or n+1 snapshot, select rules for Education in the Engineering Dashboard.
+
+![Select Rule For Education](https://github.com/CAST-Extend/com.castsoftware.uc.ContinuousImprovementReport/raw/master/ED-EducateRule.jpg)
+
+![Education Plan Example](https://github.com/CAST-Extend/com.castsoftware.uc.ContinuousImprovementReport/raw/master/EducationPlan.jpg)
+
+
 4. Generate a **second** or n+1 snapshot on a different source code from the previous snapshot 
 * The report won't be generated in there is only one snapshot (a warning will be issued)
 
