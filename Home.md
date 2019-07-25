@@ -130,7 +130,7 @@ Note: it is possible to change the snapshots to compare in the batch file that g
 
 **There is a sample report under the "Batch\Sample" folder in the extension installation folder.**
 
-![Summary Sheet](https://github.com/CAST-Extend/com.castsoftware.uc.NewViolationsReport/raw/master/SampleSummarySheet.jpg)
+![Summary Sheet](https://github.com/CAST-Extend/com.castsoftware.uc.ContinuousImprovementReport/raw/master/SampleSummary.jpg)
 
 ![List of New Violations](https://github.com/CAST-Extend/com.castsoftware.uc.NewViolationsReport/raw/master/SampleList.jpg)
 
