@@ -153,4 +153,6 @@ Note: it is possible to change the snapshots to compare in the batch file that g
 
 <a name="RNs"></a>
 # Release Notes
-
+## Version 1.0.1 Release Notes
+* Extension packaging done with an older version of nuget (3.5) compatible with the Extension Downloader.
+* Add a check to verify if there are rules selected in the Education program. If none, warning and report is not generated.
